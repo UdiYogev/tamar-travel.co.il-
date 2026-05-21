@@ -3,7 +3,7 @@
 import Link from "next/link"
 
 export default function WhatsAppFloat({
-  phone = "972500000000",
+  phone = "972504225770",
   message = "שלום, אשמח לפרטים על חבילה",
 }: {
   phone?: string
